@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Zuno AI | Your Knowledge, Your Way</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <h2>✦ Zuno AI</h2>
+
+            <nav>
+                <a href="#" class="active">Dashboard</a>
+                <a href="#upload">My Documents</a>
+                <a href="#assistant">AI Assistant</a>
+                <a href="#insights">Insights</a>
+            </nav>
+
+            <div class="sidebar-footer">
+                Intelligent Document Assistant
+            </div>
+
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <!-- Topbar -->
+            <header class="topbar">
+
+                <div>
+                    <h1>Welcome to Zuno AI</h1>
+                    <p>Your personal document intelligence workspace.</p>
+                </div>
+
+                <span class="status">● AI Ready</span>
+
+            </header>
+
+            <!-- Overview -->
+            <section class="overview">
+
+                <div class="stat-card">
+                    <h3>Documents</h3>
+                    <p id="documentCount">0</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>AI Analyses</h3>
+                    <p id="analysisCount">0</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Questions Asked</h3>
+                    <p id="questionCount">0</p>
+                </div>
+
+            </section>
+
+            <!-- Upload Section -->
+            <section class="panel" id="upload">
+
+                <h2>Upload your document</h2>
+
+                <p>
+                    Upload PDF or TXT files to begin analysing
+                    your information.
+                </p>
+
+                <input
+                    type="file"
+                    id="documentInput"
+                    accept=".pdf,.txt"
+                    multiple
+                >
+
+                <button id="uploadButton">
+                    Upload Document
+                </button>
+
+            </section>
+
+            <!-- AI Assistant -->
+            <section class="panel" id="assistant">
+
+                <h2>Ask Zuno AI</h2>
+
+                <p>
+                    Ask questions about your uploaded documents.
+                </p>
+
+                <div id="chatMessages">
+
+                    <p class="welcome-message">
+                        Hello! Upload a document and I'll help
+                        you understand it.
+                    </p>
+
+                </div>
+
+                <div class="chat-input">
+
+                    <input
+                        type="text"
+                        id="questionInput"
+                        placeholder="Ask something about your document..."
+                    >
+
+                    <button id="sendButton">
+                        Send
+                    </button>
+
+                </div>
+
+            </section>
+
+            <!-- Document Insights -->
+            <section class="panel" id="insights">
+
+                <h2>Document Insights</h2>
+
+                <p>
+                    Generate an automatic summary of any uploaded
+                    document, including key findings and action items.
+                </p>
+
+                <div class="summary-controls">
+
+                    <select id="summaryDocumentSelect">
+                        <option value="">
+                            Select a document to summarize
+                        </option>
+                    </select>
+
+                    <button id="generateSummaryButton">
+                        Generate Summary
+                    </button>
+
+                </div>
+
+                <div id="summaryStatus"></div>
+
+                <div id="summaryResult"></div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <!-- Markdown and HTML Security Libraries -->
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/dompurify@3.2.6/dist/purify.min.js"></script>
+
+    <!-- Application Scripts -->
+    <script src="js/app.js"></script>
+    <script src="js/chat.js"></script>
+
+</body>
+</html>
